@@ -17,8 +17,12 @@ public class Store {
         return List.copyOf(catalog);
     }
     public void printCatalog(){
+        System.out.println("ID\tName\t\t\tPrice\tPricing");
         for(Product product: catalog){
-            System.out.println(product.getId() + "  " + product.getName() + "  " + product.getBasePrice() + "  " + product.getPricingNote());
+            System.out.println(product.getId()
+                    + "\t" + product.getName()
+                    + "\t\t" + product.getBasePrice()
+                    + "\t" + product.getPricingNote());
         }
     }
 

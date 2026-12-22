@@ -84,6 +84,13 @@ public class Order {
         }
         return null;
     }
+    public void printOrderItems(){
+        System.out.println("#   product\t\tQty  Line total");
+        for(int i = 0 ; i < items.size(); i++){
+            System.out.println( i + 1 + "   "+ items.get(i).getProduct().getName() +
+                            "\t\t" + items.get(i).getQuantity()+ "  "+ items.get(i).getTotal());
+        }
+    }
     public void removeItem(String productId){
         if(status != OrderStatus.PENDING){
             throw new IllegalStateException("Items can only be changed while the order is PENDING. Current status: " + status.name());
@@ -125,6 +132,16 @@ public class Order {
         this.paymentFee = fee;
         this.amountPaid = amount;
         return true;
+    }
+    public boolean isPaid(){
+        if(this.status == OrderStatus.PAID
+                || this.status == OrderStatus.SHIPPED
+                || this.status ==OrderStatus.DELIVERED )
+        {
+            return true;
+        }else{
+            return false;
+        }
     }
     public void ship(){
         if(this.status != OrderStatus.PAID){
