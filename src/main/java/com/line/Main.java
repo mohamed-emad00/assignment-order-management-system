@@ -196,7 +196,7 @@ public class Main {
                                    + "\t" + order.calculateTotal()
                                    + "\t" + order.getStatus());
                        }
-                       System.out.println("----------------------");
+                       System.out.println("-----------------------");
                    }
                    default ->
                        System.out.println("Invalid option: you must choose from 1 : 10");
