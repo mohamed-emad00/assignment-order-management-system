@@ -80,7 +80,7 @@ public class Main {
                        Order order = store.findOrder(orderId);
                        Product product = store.findProduct(productId);
                        OrderItem  orderItem = order.addItem(product,quantity);
-                       System.out.println("Added 5 x " + product.getName() + " to " + order.getOrderId() + " Now: quantity " + orderItem.getQuantity() + ", line total " + order.calculateTotal());
+                       System.out.println("Added "+ quantity +" x " + product.getName() + " to " + order.getOrderId() + " Now: quantity " + orderItem.getQuantity() + ", line total " + order.calculateTotal());
                    }
                    case 4 -> {
                        System.out.print("Enter the order Id to remove product from it: ");
