@@ -153,6 +153,7 @@ public class Main {
                                } else {
                                    System.out.println("Payment declined by " + paymentMethod.getName() + "Order " + order.getOrderId() + " is still " + order.getStatus());
                                }
+                               break;
                            }else{
                                System.out.println("Error in payment method");
                            }
@@ -183,7 +184,7 @@ public class Main {
                            System.out.println("Refund: " +refund );
                        }
                        if(order.getPaymentFee() > 0){
-                           System.out.println("( the payment fee of" + order.getPaymentFee() + " is not refunded )");
+                           System.out.println("( the payment fee of " + order.getPaymentFee() + " is not refunded )");
                        }
                    }
                    case 10 -> {

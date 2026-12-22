@@ -1,0 +1,308 @@
+# one order per payment method:
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:2
+Enter the customer name: mohamed
+Order ORD-1001 created for mohamed. Status: PENDING
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:3
+Enter Order Id: ORD-1001
+Enter Product Id: P4
+Enter quantity you went: 5
+Added 5 x Notebook A5 to ORD-1001 Now: quantity 5, line total 225.0
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:6
+Enter the order id to pay it: ORD-1001
+Order total: 225.0
+1. COD
+2. Card
+3. Wallet
+Choose the payment option: 2
+--- require card info ----
+Enter card holder name: mohamed
+Enter card number: 1234567891111111
+Enter card limit: 250
+Payment successful with Card ending 111
+Order total: 225.0 | fee: 4.5 | Amount charged: 229.5
+Order ORD-1001 is now PAID
+-------------------------------------------
+# declined payment
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:2
+Enter the customer name: mohamed
+Order ORD-1001 created for mohamed. Status: PENDING
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:3
+Enter Order Id: ORD-1001
+Enter Product Id: p5
+Enter quantity you went: 2
+Added 2 x Desk Lamp to ORD-1001 Now: quantity 2, line total 1800.0
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:6
+Enter the order id to pay it: ORD-1001
+Order total: 1800.0
+1. COD
+2. Card
+3. Wallet
+Choose the payment option: 3
+------- require wallet info ----
+Enter the phone number: 01014971145
+Enter the balance: 100
+Rejected payment
+--------------------------------
+# cancellation with a refund
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:2
+Enter the customer name: mohamed
+Order ORD-1001 created for mohamed. Status: PENDING
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:3
+Enter Order Id: ORD-1001
+Enter Product Id: p3
+Enter quantity you went: 3
+Added 3 x Glass Vase to ORD-1001 Now: quantity 3, line total 1530.0
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:6
+Enter the order id to pay it: ORD-1001
+Order total: 1530.0
+1. COD
+2. Card
+3. Wallet
+Choose the payment option: 1
+Payment successful with Cash On Delivery
+Order total: 1530.0 | fee: 25.0 | Amount charged: 1555.0
+Order ORD-1001 is now PAID
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:9
+Enter the order id to cancel it: ORD-1001
+Order ORD-1001 is now CANCELLED
+Refund: 1530.0
+( the payment fee of 25.0 is not refunded )
+---------------------------------------------
+# error messages
+1-
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:2
+Enter the customer name: mohaemd
+Order ORD-1001 created for mohaemd. Status: PENDING
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:3
+Enter Order Id: 123
+Enter Product Id: 123
+Enter quantity you went: 3
+Order not found with id: 123
+---------------------------
+2-
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:2
+Enter the customer name: mohaemd
+Order ORD-1001 created for mohaemd. Status: PENDING
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:3
+Enter Order Id: ORD-1001
+Enter Product Id: 23
+Enter quantity you went: 2
+Product not found with id: 23
+---------------------------
+3-
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:2
+Enter the customer name: mohamed
+Order ORD-1001 created for mohamed. Status: PENDING
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:3
+Enter Order Id: ORD-1001
+Enter Product Id: p3
+Enter quantity you went: 8
+Added 8 x Glass Vase to ORD-1001 Now: quantity 8, line total 4080.0
+===== ShopEase Order Manager =====
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exi
+Choose an option:7
+Enter the order id to ship it: ORD-1001
+Cannot move order ORD-1001 from PENDING to SHIPPED
+
